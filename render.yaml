@@ -2,10 +2,9 @@ services:
   # 1. Spring Boot Web Service
   - type: web
     name: smart-procurement-backend
-    env: java
+    env: docker
     rootDir: smart-procurement-system
-    buildCommand: mvn clean package -DskipTests
-    startCommand: java -jar target/smart-procurement-system-0.0.1-SNAPSHOT.jar
+
     envVars:
       - key: SPRING_PROFILES_ACTIVE
         value: prod
